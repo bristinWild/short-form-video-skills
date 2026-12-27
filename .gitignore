@@ -1,0 +1,14 @@
+# Your face, voice and finished videos stay on your computer
+brand/face/*
+!brand/face/README.md
+*.mp4
+*.mov
+*.mp3
+*.wav
+out/
+
+# Keys
+.env*
+.claude/settings.local.json
+.DS_Store
+__pycache__/

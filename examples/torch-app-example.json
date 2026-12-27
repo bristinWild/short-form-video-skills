@@ -1,0 +1,48 @@
+{
+  "id": "torch-app-example",
+  "title": "Format example: a torch app that wants your contacts",
+  "language": "en",
+  "video_mode": "collage",
+  "cover": { "expression": "side_eye", "text": "Why my contacts?!" },
+  "script": [
+    {
+      "narration": "[curious] Why does a torch app want your contacts?",
+      "on_screen_text": "Why my contacts?!",
+      "visual": {
+        "type": "face", "expression": "side_eye",
+        "expression_swap": { "to": "confused", "on": "contacts" },
+        "pose": "arms_crossed", "position": "right", "background": "matchbox",
+        "props": [{ "name": "phone", "side": "left", "on": "does" }],
+        "sfx": [{ "name": "pop", "on": "does" }]
+      }
+    },
+    {
+      "narration": "Think about it. A torch only needs the light.",
+      "on_screen_text": "It only needs the light",
+      "visual": {
+        "type": "face", "expression": "thinking", "background": "notebook", "transition": "page_flip",
+        "elements": [{ "kind": "check", "text": "Light" }, { "kind": "cross", "text": "Contacts" }]
+      }
+    },
+    {
+      "narration": "[whispers] Open your settings and switch that permission off.",
+      "on_screen_text": "Switch it off",
+      "visual": {
+        "type": "face", "expression": "whisper", "figure": "floating_head", "background": "night",
+        "props": [{ "name": "lock", "side": "left", "on": "permission" }],
+        "sfx": [{ "name": "click", "on": "off" }]
+      }
+    },
+    {
+      "narration": "[excited] And you're done!",
+      "on_screen_text": "Done!",
+      "visual": {
+        "type": "face", "expression": "sunglasses", "pose": "wave", "background": "sky",
+        "big_text": { "text": "DONE", "on": "done" },
+        "sfx": [{ "name": "ding", "on": "done" }]
+      }
+    }
+  ],
+  "voice_notes": { "tone": "happy, excited, playful", "pace": "fast" },
+  "colours": { "background": "#0FA3BF", "text": "#17151A", "accent": "#C2104A" }
+}
